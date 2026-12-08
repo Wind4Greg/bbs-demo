@@ -38,3 +38,10 @@ npm run dev
 ```sh
 npm run build
 ```
+
+## BLS48-581 version
+
+The [bls48-demo/](bls48-demo/) folder holds a separate copy of this demo that
+runs BBS over the BLS48-581 curve, using the experimental BLS48-581 work in the
+BBS library. It has its own `package.json` and builds separately; see its
+README.
