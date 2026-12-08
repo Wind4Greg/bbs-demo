@@ -36,8 +36,9 @@ deployed in any folder, for example next to the original demo.
 ## Differences from the BLS12-381 demo
 
 - Private keys are 65 bytes (130 hex characters); public keys are 584 bytes.
-- The first public key derivation builds a precomputed table for the G2 base
-  point (about 1.5 s); later derivations take a few milliseconds.
+- The first public key derivation builds noble-curves' precomputed table for
+  the G2 base point (8-bit window: 8,448 points, about 1.5 s and 21 MB of heap
+  measured in Node); later derivations take a few milliseconds.
 - Signature and proof bundles carry a `ciphersuite` field, so a bundle from the
   BLS12-381 demo is rejected with a clear message.
 - Proof generation sorts disclosed indexes numerically and clears selections
